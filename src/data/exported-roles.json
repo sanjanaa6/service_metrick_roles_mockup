@@ -1,0 +1,1225 @@
+{
+  "user_tables": [
+    "user_additional_roles",
+    "user_roles",
+    "user_submodule_assignments",
+    "user_submodules",
+    "user_views",
+    "users"
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "SuperAdmin",
+      "organizationId": 1,
+      "system_role_id": 5,
+      "system_role_name": "Admin",
+      "access_level": "write",
+      "hierarchy_level": 0,
+      "can_assign_leads": true,
+      "can_manage_users": true,
+      "can_manage_roles": true,
+      "can_manage_branches": true,
+      "can_import_data": true,
+      "auto_assign_target": "none",
+      "allowed_platforms": [
+        "web",
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "branches.manage",
+        "context.read",
+        "incentives.config.manage",
+        "incentives.config.read",
+        "incentives.payouts.decide",
+        "incentives.payouts.export",
+        "incentives.payouts.read",
+        "incentives.payouts.settle",
+        "incentives.payouts.submit",
+        "incentives.reports.read",
+        "incentives.schedule.manage",
+        "leaderboard.participant",
+        "leaderboard.read",
+        "leads.assign",
+        "leads.create",
+        "leads.import",
+        "leads.read",
+        "leads.update",
+        "platform.mobile.access",
+        "platform.web.access",
+        "reports.descendants",
+        "roles.delegate.protected",
+        "roles.manage",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.incentive-config.view",
+        "screen.incentive-payouts.view",
+        "screen.incentive-reports.view",
+        "screen.leads.view",
+        "screen.mobile.dashboard.view",
+        "screen.mobile.incentives.view",
+        "screen.mobile.leaderboard.view",
+        "screen.mobile.profile.view",
+        "screen.onboarding.view",
+        "screen.role-management.view",
+        "users.manage",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Dent Module Manager",
+      "organizationId": 1,
+      "system_role_id": 4,
+      "system_role_name": "Manager",
+      "access_level": "write",
+      "hierarchy_level": 40,
+      "can_assign_leads": false,
+      "can_manage_users": true,
+      "can_manage_roles": true,
+      "can_manage_branches": true,
+      "can_import_data": false,
+      "auto_assign_target": "none",
+      "allowed_platforms": [
+        "web"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "branches.manage",
+        "context.read",
+        "leaderboard.read",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.web.access",
+        "reports.descendants",
+        "roles.manage",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "screen.role-management.view",
+        "users.manage",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Insurance Module Manager",
+      "organizationId": 1,
+      "system_role_id": 4,
+      "system_role_name": "Manager",
+      "access_level": "write",
+      "hierarchy_level": 40,
+      "can_assign_leads": false,
+      "can_manage_users": true,
+      "can_manage_roles": true,
+      "can_manage_branches": true,
+      "can_import_data": false,
+      "auto_assign_target": "none",
+      "allowed_platforms": [
+        "web"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "branches.manage",
+        "context.read",
+        "leaderboard.read",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.web.access",
+        "reports.descendants",
+        "roles.manage",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "screen.role-management.view",
+        "users.manage",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Emission Module Manager",
+      "organizationId": 1,
+      "system_role_id": 4,
+      "system_role_name": "Manager",
+      "access_level": "write",
+      "hierarchy_level": 40,
+      "can_assign_leads": false,
+      "can_manage_users": true,
+      "can_manage_roles": true,
+      "can_manage_branches": true,
+      "can_import_data": false,
+      "auto_assign_target": "none",
+      "allowed_platforms": [
+        "web"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "branches.manage",
+        "context.read",
+        "leaderboard.read",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.web.access",
+        "reports.descendants",
+        "roles.manage",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "screen.role-management.view",
+        "users.manage",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "FC Module Manager",
+      "organizationId": 1,
+      "system_role_id": 4,
+      "system_role_name": "Manager",
+      "access_level": "write",
+      "hierarchy_level": 40,
+      "can_assign_leads": false,
+      "can_manage_users": true,
+      "can_manage_roles": true,
+      "can_manage_branches": true,
+      "can_import_data": false,
+      "auto_assign_target": "none",
+      "allowed_platforms": [
+        "web"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "branches.manage",
+        "context.read",
+        "leaderboard.read",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.web.access",
+        "reports.descendants",
+        "roles.manage",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "screen.role-management.view",
+        "users.manage",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Insurance Primary PIC",
+      "organizationId": 1,
+      "system_role_id": 1,
+      "system_role_name": "PIC",
+      "access_level": "write",
+      "hierarchy_level": 50,
+      "can_assign_leads": true,
+      "can_manage_users": false,
+      "can_manage_roles": false,
+      "can_manage_branches": false,
+      "can_import_data": false,
+      "auto_assign_target": "live",
+      "allowed_platforms": [
+        "web",
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "context.read",
+        "leaderboard.read",
+        "leads.assign",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.mobile.access",
+        "platform.web.access",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Insurance Secondary PIC",
+      "organizationId": 1,
+      "system_role_id": 1,
+      "system_role_name": "PIC",
+      "access_level": "write",
+      "hierarchy_level": 60,
+      "can_assign_leads": false,
+      "can_manage_users": false,
+      "can_manage_roles": false,
+      "can_manage_branches": false,
+      "can_import_data": false,
+      "auto_assign_target": "backdated",
+      "allowed_platforms": [
+        "web",
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "context.read",
+        "leaderboard.read",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.mobile.access",
+        "platform.web.access",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Insurance Branch PIC",
+      "organizationId": 1,
+      "system_role_id": 1,
+      "system_role_name": "PIC",
+      "access_level": "write",
+      "hierarchy_level": 70,
+      "can_assign_leads": false,
+      "can_manage_users": false,
+      "can_manage_roles": false,
+      "can_manage_branches": false,
+      "can_import_data": false,
+      "auto_assign_target": "live",
+      "allowed_platforms": [
+        "web",
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "context.read",
+        "leaderboard.read",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.mobile.access",
+        "platform.web.access",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Dent Primary PIC",
+      "organizationId": 1,
+      "system_role_id": 1,
+      "system_role_name": "PIC",
+      "access_level": "write",
+      "hierarchy_level": 50,
+      "can_assign_leads": true,
+      "can_manage_users": false,
+      "can_manage_roles": false,
+      "can_manage_branches": false,
+      "can_import_data": false,
+      "auto_assign_target": "live",
+      "allowed_platforms": [
+        "web",
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "context.read",
+        "leaderboard.read",
+        "leads.assign",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.mobile.access",
+        "platform.web.access",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Dent Secondary PIC",
+      "organizationId": 1,
+      "system_role_id": 1,
+      "system_role_name": "PIC",
+      "access_level": "write",
+      "hierarchy_level": 60,
+      "can_assign_leads": false,
+      "can_manage_users": false,
+      "can_manage_roles": false,
+      "can_manage_branches": false,
+      "can_import_data": false,
+      "auto_assign_target": "backdated",
+      "allowed_platforms": [
+        "web",
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "context.read",
+        "leaderboard.read",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.mobile.access",
+        "platform.web.access",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Extended Warranty Primary PIC",
+      "organizationId": 1,
+      "system_role_id": 1,
+      "system_role_name": "PIC",
+      "access_level": "write",
+      "hierarchy_level": 50,
+      "can_assign_leads": true,
+      "can_manage_users": false,
+      "can_manage_roles": false,
+      "can_manage_branches": false,
+      "can_import_data": false,
+      "auto_assign_target": "live",
+      "allowed_platforms": [
+        "web",
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "context.read",
+        "leaderboard.read",
+        "leads.assign",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.mobile.access",
+        "platform.web.access",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Battery Primary PIC",
+      "organizationId": 1,
+      "system_role_id": 1,
+      "system_role_name": "PIC",
+      "access_level": "write",
+      "hierarchy_level": 50,
+      "can_assign_leads": true,
+      "can_manage_users": false,
+      "can_manage_roles": false,
+      "can_manage_branches": false,
+      "can_import_data": false,
+      "auto_assign_target": "live",
+      "allowed_platforms": [
+        "web",
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "context.read",
+        "leaderboard.read",
+        "leads.assign",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.mobile.access",
+        "platform.web.access",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Emission Primary PIC",
+      "organizationId": 1,
+      "system_role_id": 1,
+      "system_role_name": "PIC",
+      "access_level": "write",
+      "hierarchy_level": 50,
+      "can_assign_leads": true,
+      "can_manage_users": false,
+      "can_manage_roles": false,
+      "can_manage_branches": false,
+      "can_import_data": false,
+      "auto_assign_target": "live",
+      "allowed_platforms": [
+        "web",
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "analytics.read",
+        "context.read",
+        "leaderboard.read",
+        "leads.assign",
+        "leads.create",
+        "leads.read",
+        "leads.update",
+        "platform.mobile.access",
+        "platform.web.access",
+        "roles.read",
+        "screen.analytics.view",
+        "screen.dashboard.view",
+        "screen.leads.view",
+        "screen.onboarding.view",
+        "users.read",
+        "views.self.manage"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Service Advisor",
+      "organizationId": 1,
+      "system_role_id": 3,
+      "system_role_name": "Service Advisor",
+      "access_level": "read",
+      "hierarchy_level": 0,
+      "can_assign_leads": false,
+      "can_manage_users": false,
+      "can_manage_roles": false,
+      "can_manage_branches": false,
+      "can_import_data": false,
+      "auto_assign_target": "none",
+      "allowed_platforms": [
+        "mobile"
+      ],
+      "lead_status_permissions": [],
+      "lead_type_permissions": [],
+      "granted_keys": [
+        "leaderboard.participant",
+        "platform.mobile.access"
+      ]
+    }
+  ],
+  "permission_catalog": [
+    {
+      "id": 14,
+      "key": "analytics.read",
+      "kind": "api",
+      "resource": "analytics",
+      "action": "read",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 8,
+      "key": "branches.manage",
+      "kind": "api",
+      "resource": "branches",
+      "action": "manage",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 17,
+      "key": "context.read",
+      "kind": "api",
+      "resource": "context",
+      "action": "read",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 30,
+      "key": "incentives.config.manage",
+      "kind": "api",
+      "resource": "incentives",
+      "action": "config.manage",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 29,
+      "key": "incentives.config.read",
+      "kind": "api",
+      "resource": "incentives",
+      "action": "config.read",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 34,
+      "key": "incentives.payouts.decide",
+      "kind": "api",
+      "resource": "incentives",
+      "action": "payouts.decide",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 35,
+      "key": "incentives.payouts.export",
+      "kind": "api",
+      "resource": "incentives",
+      "action": "payouts.export",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 32,
+      "key": "incentives.payouts.read",
+      "kind": "api",
+      "resource": "incentives",
+      "action": "payouts.read",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 36,
+      "key": "incentives.payouts.settle",
+      "kind": "api",
+      "resource": "incentives",
+      "action": "payouts.settle",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 33,
+      "key": "incentives.payouts.submit",
+      "kind": "api",
+      "resource": "incentives",
+      "action": "payouts.submit",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 37,
+      "key": "incentives.reports.read",
+      "kind": "api",
+      "resource": "incentives",
+      "action": "reports.read",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 31,
+      "key": "incentives.schedule.manage",
+      "kind": "api",
+      "resource": "incentives",
+      "action": "schedule.manage",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 15,
+      "key": "leaderboard.read",
+      "kind": "api",
+      "resource": "leaderboard",
+      "action": "read",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 12,
+      "key": "leads.assign",
+      "kind": "api",
+      "resource": "leads",
+      "action": "assign",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 10,
+      "key": "leads.create",
+      "kind": "api",
+      "resource": "leads",
+      "action": "create",
+      "supported_platforms": [
+        "web",
+        "mobile"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 13,
+      "key": "leads.import",
+      "kind": "api",
+      "resource": "leads",
+      "action": "import",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 9,
+      "key": "leads.read",
+      "kind": "api",
+      "resource": "leads",
+      "action": "read",
+      "supported_platforms": [
+        "web",
+        "mobile"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 11,
+      "key": "leads.update",
+      "kind": "api",
+      "resource": "leads",
+      "action": "update",
+      "supported_platforms": [
+        "web",
+        "mobile"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 2,
+      "key": "platform.mobile.access",
+      "kind": "api",
+      "resource": "platform",
+      "action": "mobile",
+      "supported_platforms": [
+        "mobile"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 1,
+      "key": "platform.web.access",
+      "kind": "api",
+      "resource": "platform",
+      "action": "web",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 6,
+      "key": "roles.manage",
+      "kind": "api",
+      "resource": "roles",
+      "action": "manage",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 5,
+      "key": "roles.read",
+      "kind": "api",
+      "resource": "roles",
+      "action": "read",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 4,
+      "key": "users.manage",
+      "kind": "api",
+      "resource": "users",
+      "action": "manage",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 3,
+      "key": "users.read",
+      "kind": "api",
+      "resource": "users",
+      "action": "read",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 18,
+      "key": "views.self.manage",
+      "kind": "api",
+      "resource": "views",
+      "action": "self-manage",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 42,
+      "key": "incentives.payouts.self-approve",
+      "kind": "policy",
+      "resource": "incentives",
+      "action": "payouts.self-approve",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 16,
+      "key": "leaderboard.participant",
+      "kind": "policy",
+      "resource": "leaderboard",
+      "action": "participant",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 25,
+      "key": "platform.role-management.admin",
+      "kind": "policy",
+      "resource": "platform",
+      "action": "role-management-admin",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": true,
+      "is_delegable": false
+    },
+    {
+      "id": 19,
+      "key": "reports.descendants",
+      "kind": "policy",
+      "resource": "reports",
+      "action": "descendants",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 7,
+      "key": "roles.delegate.protected",
+      "kind": "policy",
+      "resource": "roles",
+      "action": "delegate-protected",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": true,
+      "is_delegable": false
+    },
+    {
+      "id": 21,
+      "key": "screen.analytics.view",
+      "kind": "screen",
+      "resource": "analytics",
+      "action": "view",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 20,
+      "key": "screen.dashboard.view",
+      "kind": "screen",
+      "resource": "dashboard",
+      "action": "view",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 26,
+      "key": "screen.mobile.dashboard.view",
+      "kind": "screen",
+      "resource": "dashboard",
+      "action": "view",
+      "supported_platforms": [
+        "mobile"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 38,
+      "key": "screen.incentive-config.view",
+      "kind": "screen",
+      "resource": "incentive-config",
+      "action": "view",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 39,
+      "key": "screen.incentive-payouts.view",
+      "kind": "screen",
+      "resource": "incentive-payouts",
+      "action": "view",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 40,
+      "key": "screen.incentive-reports.view",
+      "kind": "screen",
+      "resource": "incentive-reports",
+      "action": "view",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 41,
+      "key": "screen.mobile.incentives.view",
+      "kind": "screen",
+      "resource": "incentives",
+      "action": "view",
+      "supported_platforms": [
+        "mobile"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 27,
+      "key": "screen.mobile.leaderboard.view",
+      "kind": "screen",
+      "resource": "leaderboard",
+      "action": "view",
+      "supported_platforms": [
+        "mobile"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 22,
+      "key": "screen.leads.view",
+      "kind": "screen",
+      "resource": "leads",
+      "action": "view",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 23,
+      "key": "screen.onboarding.view",
+      "kind": "screen",
+      "resource": "onboarding",
+      "action": "view",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 28,
+      "key": "screen.mobile.profile.view",
+      "kind": "screen",
+      "resource": "profile",
+      "action": "view",
+      "supported_platforms": [
+        "mobile"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    },
+    {
+      "id": 24,
+      "key": "screen.role-management.view",
+      "kind": "screen",
+      "resource": "role-management",
+      "action": "view",
+      "supported_platforms": [
+        "web"
+      ],
+      "is_active": true,
+      "is_protected": false,
+      "is_delegable": true
+    }
+  ],
+  "sub_modules": [
+    {
+      "id": 1,
+      "name": "Dent",
+      "moduleId": 1,
+      "module_name": "ClickDent"
+    },
+    {
+      "id": 2,
+      "name": "Insurance",
+      "moduleId": 2,
+      "module_name": "ClickPolicy"
+    },
+    {
+      "id": 3,
+      "name": "Emission",
+      "moduleId": 2,
+      "module_name": "ClickPolicy"
+    },
+    {
+      "id": 4,
+      "name": "FC",
+      "moduleId": 2,
+      "module_name": "ClickPolicy"
+    },
+    {
+      "id": 9,
+      "name": "Extended Warranty",
+      "moduleId": 7,
+      "module_name": "VAS"
+    },
+    {
+      "id": 10,
+      "name": "Battery",
+      "moduleId": 7,
+      "module_name": "VAS"
+    }
+  ],
+  "role_onboarding_policies": [],
+  "branches": [
+    {
+      "id": 1,
+      "name": "Nandi Toyota Hosur Road",
+      "organizationId": 1
+    },
+    {
+      "id": 20,
+      "name": "Nandi Toyota Whitefield",
+      "organizationId": 1
+    },
+    {
+      "id": 21,
+      "name": "Nandi Toyota Bommanahalli",
+      "organizationId": 1
+    },
+    {
+      "id": 23,
+      "name": "Nandi Toyota Kanakapura Road ",
+      "organizationId": 1
+    },
+    {
+      "id": 24,
+      "name": "Nandi Toyota Banaswadi",
+      "organizationId": 1
+    },
+    {
+      "id": 30,
+      "name": "BG Road",
+      "organizationId": 1
+    },
+    {
+      "id": 31,
+      "name": "KR Road",
+      "organizationId": 1
+    }
+  ],
+  "system_roles": [
+    {
+      "id": 1,
+      "role": "PIC"
+    },
+    {
+      "id": 2,
+      "role": "Team Lead"
+    },
+    {
+      "id": 3,
+      "role": "Service Advisor"
+    },
+    {
+      "id": 4,
+      "role": "Manager"
+    },
+    {
+      "id": 5,
+      "role": "Admin"
+    },
+    {
+      "id": 6,
+      "role": "PlatformAdmin"
+    }
+  ]
+}

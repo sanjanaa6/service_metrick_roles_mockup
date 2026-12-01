@@ -1,0 +1,43 @@
+export interface LeadFilters {
+  module: string;
+  subModule: string;
+  status: string;
+  branch: string;
+  branchPics: string;
+  leadType: string;
+  severity: string;
+  startDate: string;
+  endDate: string;
+  followUpDatePreset: string;
+  followUpDateFrom: string;
+  followUpDateTo: string;
+  insuranceProtect: string;
+  insuranceExpiryDatePreset: string;
+  insuranceExpiryDateFrom: string;
+  insuranceExpiryDateTo: string;
+  emissionExpiryDatePreset: string;
+  emissionExpiryDateFrom: string;
+  emissionExpiryDateTo: string;
+  fcExpiryDatePreset: string;
+  fcExpiryDateFrom: string;
+  fcExpiryDateTo: string;
+  batteryExpiryDatePreset: string;
+  batteryExpiryDateFrom: string;
+  batteryExpiryDateTo: string;
+  extendedWarrantyExpiryDatePreset: string;
+  extendedWarrantyExpiryDateFrom: string;
+  extendedWarrantyExpiryDateTo: string;
+  limit: number;
+  offset: number;
+  sortOrder: string;
+  selectedDateRange: string;
+  recommendation: string;
+  sort_field: string;
+  sort_order: "asc" | "desc" | "";
+  page: number;
+  search: string;
+  duplicate: string;
+  showHeader: boolean;
+}
+
+export type LeadFiltersKey = keyof LeadFilters;

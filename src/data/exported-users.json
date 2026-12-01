@@ -1,0 +1,242 @@
+[
+    {
+        "id": 1,
+        "name": "Allen",
+        "email": "allensaju73@gmail.com",
+        "emp_id": "",
+        "phone_number": "+916376921423",
+        "organizationId": 1,
+        "primary_role_id": 1,
+        "primary_role_name": "SuperAdmin",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Pallavi",
+        "email": "nandi3c@gmail.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 6,
+        "primary_role_name": "Insurance Primary PIC",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Nithya J N",
+        "email": "nithyajn9@gmail.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 7,
+        "primary_role_name": "Insurance Secondary PIC",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Sahana M",
+        "email": "sahanam707@gmail.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 7,
+        "primary_role_name": "Insurance Secondary PIC",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Josvin",
+        "email": "josvin@nanditoyota.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 5,
+        "primary_role_name": "FC Module Manager",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Nalini",
+        "email": "nalini@nanditoyota.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 1,
+        "primary_role_name": "SuperAdmin",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Ravi",
+        "email": "ravi@nanditoyota.com",
+        "emp_id": "323",
+        "phone_number": "9880336343",
+        "organizationId": 1,
+        "primary_role_id": 3,
+        "primary_role_name": "Insurance Module Manager",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Sunil S P",
+        "email": "sunilsp867@gmail.com",
+        "emp_id": null,
+        "phone_number": "+919008212253",
+        "organizationId": 1,
+        "primary_role_id": 9,
+        "primary_role_name": "Dent Primary PIC",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Leelavathi",
+        "email": "v.leelavathi27@gmail.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 7,
+        "primary_role_name": "Insurance Secondary PIC",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 17,
+        "name": "Vineesh",
+        "email": "bl02a_parts@nanditoyota.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 12,
+        "primary_role_name": "Battery Primary PIC",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Archana",
+        "email": "umashankar@orangecare.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 13,
+        "primary_role_name": "Emission Primary PIC",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Gunashree",
+        "email": "raviguna52@gmail.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 11,
+        "primary_role_name": "Extended Warranty Primary PIC",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Swasthika",
+        "email": "swasthika051304@gmail.com",
+        "emp_id": null,
+        "phone_number": null,
+        "organizationId": 1,
+        "primary_role_id": 8,
+        "primary_role_name": "Insurance Branch PIC",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 21,
+        "name": "Darshan V L",
+        "email": "darshan7vlingaraj@gmail.com",
+        "emp_id": null,
+        "phone_number": "+916360138365",
+        "organizationId": 1,
+        "primary_role_id": 14,
+        "primary_role_name": "Service Advisor",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 22,
+        "name": "Gopal Krishna G",
+        "email": "gopalkrishnagopy1995@gmail.com",
+        "emp_id": null,
+        "phone_number": "+918296335689",
+        "organizationId": 1,
+        "primary_role_id": 14,
+        "primary_role_name": "Service Advisor",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 23,
+        "name": "Suresh S",
+        "email": "ms.saisuresh@gmail.com",
+        "emp_id": null,
+        "phone_number": "+919916940407",
+        "organizationId": 1,
+        "primary_role_id": 14,
+        "primary_role_name": "Service Advisor",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 24,
+        "name": "Adesh Kumar",
+        "email": "hegdeadesh0@gmail.com",
+        "emp_id": null,
+        "phone_number": "+919880671466",
+        "organizationId": 1,
+        "primary_role_id": 14,
+        "primary_role_name": "Service Advisor",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 25,
+        "name": "Manjunath M",
+        "email": "manjunath.m1329@gmail.com",
+        "emp_id": null,
+        "phone_number": "+919620553939",
+        "organizationId": 1,
+        "primary_role_id": 14,
+        "primary_role_name": "Service Advisor",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 26,
+        "name": "Yadu Kumar H D",
+        "email": "yadukumar401@gmail.com",
+        "emp_id": null,
+        "phone_number": "+919739519196",
+        "organizationId": 1,
+        "primary_role_id": 14,
+        "primary_role_name": "Service Advisor",
+        "additional_role_ids": [
+        ]
+    },
+    {
+        "id": 28,
+        "name": "Manjunath D N ",
+        "email": "manjunathadn1@gmail.com",
+        "emp_id": null,
+        "phone_number": "+919916910866",
+        "organizationId": 1,
+        "primary_role_id": 14,
+        "primary_role_name": "Service Advisor",
+        "additional_role_ids": [
+        ]
+    }
+]
