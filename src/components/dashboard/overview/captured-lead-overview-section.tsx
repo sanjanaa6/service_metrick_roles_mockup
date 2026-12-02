@@ -20,10 +20,10 @@ export function CapturedLeadOverviewSection({
   return (
     <section className="space-y-5">
       <div>
-        <h2 className="text-2xl font-semibold text-foreground">
+        <h2 className="text-base font-semibold text-foreground">
           Captured Lead Overview
         </h2>
-        <p className="text-lg text-muted-foreground">
+        <p className="text-sm text-muted-foreground">
           Monitor lead acquisition and qualification status
         </p>
       </div>

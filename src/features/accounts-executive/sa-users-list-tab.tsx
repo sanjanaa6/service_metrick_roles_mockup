@@ -431,7 +431,7 @@ export function SaUsersListTab({
                   {stat.count} user{stat.count === 1 ? "" : "s"}
                 </span>
               </div>
-              <p className="mt-2.5 text-xl font-bold tabular-nums text-foreground">
+              <p className="mt-2 text-lg font-bold tabular-nums text-foreground">
                 {formatCurrencyINR(stat.amount)}
               </p>
               <p className="mt-0.5 text-xs text-muted-foreground">

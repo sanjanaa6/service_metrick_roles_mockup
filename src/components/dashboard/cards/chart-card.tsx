@@ -53,9 +53,9 @@ export function ChartCard({
       <CardContent className="flex flex-col gap-2 px-5 h-full">
         <div className="flex items-start justify-between gap-2">
           <div>
-            <h3 className="text-[19px] font-bold uppercase text-muted-foreground">{title}</h3>
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-foreground/90">{title}</h3>
             {subtitle && (
-              <p className="text-[16px] text-muted-foreground -mt-0.5">
+              <p className="text-xs text-muted-foreground mt-0.5">
                 {subtitle}
               </p>
             )}

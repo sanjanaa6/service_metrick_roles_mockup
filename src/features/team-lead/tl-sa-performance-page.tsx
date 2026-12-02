@@ -147,6 +147,7 @@ export default function TlSaPerformancePage() {
   const saChartOption: EChartsOption = useMemo(() => {
     const ordered = [...filteredRows].slice(0, 8);
     return {
+      textStyle: { fontFamily: '"Noto Sans", sans-serif' },
       tooltip: { trigger: "axis", axisPointer: { type: "shadow" } },
       legend: { data: ["Generated", "Qualified", "Converted"], bottom: 0 },
       grid: { left: "3%", right: "4%", top: "10%", bottom: "16%", containLabel: true },
@@ -206,6 +207,7 @@ export default function TlSaPerformancePage() {
     }));
 
     return {
+      textStyle: { fontFamily: '"Noto Sans", sans-serif' },
       tooltip: {
         trigger: "axis",
         axisPointer: { type: "shadow" },
@@ -262,8 +264,8 @@ export default function TlSaPerformancePage() {
     <>
       <PageHeader>
         <div>
-          <div className="mt-1 flex flex-wrap items-center gap-2">
-            <h1 className="text-[25px] font-semibold tracking-tight text-foreground">
+          <div className="flex flex-wrap items-center gap-2">
+            <h1 className="text-xl font-semibold tracking-tight text-foreground">
               SA Performance
             </h1>
             <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-200 bg-sky-50 px-2.5 py-0.5 text-xs font-semibold text-sky-800">
@@ -271,7 +273,7 @@ export default function TlSaPerformancePage() {
               {branchName}
             </span>
           </div>
-          <p className="mt-0.5 text-[15px] text-muted-foreground">
+          <p className="mt-0.5 text-sm text-muted-foreground">
             Team Lead workspace for {tlName} · Tracking {totals.saCount} reporting SA
             {totals.saCount === 1 ? "" : "s"}, lead funnel activity, conversions, and revenue generated
           </p>

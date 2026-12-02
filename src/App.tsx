@@ -1,4 +1,5 @@
 import { Provider, useSelector } from "react-redux";
+import { ConfigProvider } from "antd";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Navigate, Outlet, Route, Routes } from "react-router-dom";
 import { Toaster } from "sonner";
@@ -92,6 +93,7 @@ const IncentivePayoutsEntry = () => {
 
 export default function App() {
   return (
+    <ConfigProvider theme={{ token: { fontFamily: '"Noto Sans", sans-serif' } }}>
     <ThemeProvider defaultTheme="light">
       <Provider store={store}>
         <QueryClientProvider client={queryClient}>
@@ -204,5 +206,6 @@ export default function App() {
         </QueryClientProvider>
       </Provider>
     </ThemeProvider>
+    </ConfigProvider>
   );
 }

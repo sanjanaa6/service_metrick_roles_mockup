@@ -96,12 +96,12 @@ export function DashboardStatCard({
     >
       <CardContent className="flex flex-col justify-between gap-2.5  px-5 h-full">
         {/* Header: label + icon */}
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-2">
           <span
             className={cn(
-              "text-lg font-bold uppercase tracking-widest",
+              "text-xs font-semibold uppercase tracking-wider",
               isGradient
-                ? (labelClass ?? "text-white/70")
+                ? (labelClass ?? "text-white/80")
                 : (labelClass ?? "text-muted-foreground"),
             )}
           >
@@ -110,7 +110,7 @@ export function DashboardStatCard({
           {Icon && (
             <div
               className={cn(
-                "flex h-8 w-8 items-center justify-center rounded-lg",
+                "flex h-8 w-8 shrink-0 items-center justify-center rounded-lg",
                 isGradient
                   ? (iconBgClass ?? "bg-white/20 backdrop-blur-sm")
                   : (iconBgClass ?? "bg-muted"),
@@ -118,7 +118,7 @@ export function DashboardStatCard({
             >
               <Icon
                 className={cn(
-                  "h-6 w-6",
+                  "h-4 w-4",
                   isGradient
                     ? (iconColorClass ?? "text-white")
                     : (iconColorClass ?? "text-muted-foreground"),
@@ -131,10 +131,10 @@ export function DashboardStatCard({
         {/* Value */}
         <p
           className={cn(
-            "font-bold tracking-tight",
+            "font-bold tracking-tight tabular-nums",
             isGradient
-              ? (valueClass ?? "text-4xl text-white")
-              : (valueClass ?? "text-3xl text-foreground"),
+              ? (valueClass ?? "text-2xl text-white")
+              : (valueClass ?? "text-xl text-foreground"),
           )}
         >
           {isPending ? "—" : displayValue}
@@ -144,8 +144,8 @@ export function DashboardStatCard({
         {subtitle && (
           <p
             className={cn(
-              "text-sm",
-              isGradient ? "text-white/60" : "text-muted-foreground",
+              "text-xs",
+              isGradient ? "text-white/75" : "text-muted-foreground",
             )}
           >
             {isPending ? "—" : subtitle}

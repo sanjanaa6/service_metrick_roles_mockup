@@ -49,10 +49,10 @@ export default function AeIncentiveConfigPage() {
     <>
       <PageHeader>
         <div>
-          <h1 className="mt-2 text-[25px] font-semibold tracking-tight text-foreground">
+          <h1 className="text-xl font-semibold tracking-tight text-foreground">
             Incentive Config
           </h1>
-          <p className="mt-0.2 text-[16px] text-muted-foreground">
+          <p className="mt-0.5 text-sm text-muted-foreground">
             Set per-lead incentives for every module — updates &quot;To be Paid&quot; balances immediately
           </p>
         </div>
@@ -105,7 +105,7 @@ export default function AeIncentiveConfigPage() {
                   <span className="truncate text-xs font-semibold text-foreground">{m.submoduleName}</span>
                   <Sparkles className="size-3.5 shrink-0 text-muted-foreground" />
                 </div>
-                <p className="mt-2 text-lg font-bold tabular-nums">
+                <p className="mt-1.5 text-base font-bold tabular-nums">
                   {m.enabled ? formatCurrencyINR(m.amountPerQualifiedLead) : "Paused"}
                 </p>
                 <p className="mt-0.5 text-[11px] text-muted-foreground">

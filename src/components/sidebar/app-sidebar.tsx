@@ -209,7 +209,7 @@ export function AppSidebar() {
             flex flex-col items-start  
           "
             >
-              <span className="text-lg font-bold tracking-tight whitespace-nowrap">
+              <span className="text-base font-bold tracking-tight whitespace-nowrap">
                 Service Metrik
               </span>
               <span className="text-[10px] font-medium text-muted-foreground uppercase tracking-wider whitespace-nowrap">

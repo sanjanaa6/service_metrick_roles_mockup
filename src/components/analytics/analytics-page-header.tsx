@@ -5,10 +5,10 @@ export function AnalyticsPageHeader() {
   return (
     <PageHeader>
       <div>
-        <h1 className="text-[25px] font-semibold text-foreground tracking-tight mt-2">
+        <h1 className="text-xl font-semibold text-foreground tracking-tight">
           Analytics
         </h1>
-        <p className="text-[16px] text-muted-foreground mt-0">
+        <p className="text-sm text-muted-foreground mt-0.5">
           Monitor and manage your business metrics
         </p>
       </div>

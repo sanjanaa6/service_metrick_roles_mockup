@@ -113,22 +113,22 @@ export function RevenueProgressCard({
         <div className="flex flex-col items-center gap-0.5">
           <div className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-indigo-500" />
-            <span className="text-2xl font-bold text-foreground">
+            <span className="text-lg font-bold text-foreground tabular-nums">
               {isPending ? "—" : formatINR(qualifiedRevenue)}
             </span>
           </div>
-          <span className="text-[16px] text-muted-foreground">
+          <span className="text-xs text-muted-foreground">
             Qualified revenue
           </span>
         </div>
         <div className="flex flex-col items-center gap-0.5">
           <div className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-[#22c55e]" />
-            <span className="text-2xl font-bold text-foreground">
+            <span className="text-lg font-bold text-foreground tabular-nums">
               {isPending ? "—" : formatINR(generatedRevenue)}
             </span>
           </div>
-          <span className="text-[16px] text-muted-foreground">
+          <span className="text-xs text-muted-foreground">
             Generated revenue
           </span>
         </div>

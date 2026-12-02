@@ -138,6 +138,7 @@ export default function AeDashboardPage() {
   }, [users, configs]);
 
   const moduleDonutOption: EChartsOption = {
+    textStyle: { fontFamily: '"Noto Sans", sans-serif' },
     tooltip: {
       trigger: "item",
       formatter: (p: any) =>
@@ -162,6 +163,7 @@ export default function AeDashboardPage() {
   };
 
   const statusBarOption: EChartsOption = {
+    textStyle: { fontFamily: '"Noto Sans", sans-serif' },
     tooltip: {
       trigger: "axis",
       formatter: (params: any) => {
@@ -205,10 +207,10 @@ export default function AeDashboardPage() {
     <>
       <PageHeader>
         <div>
-          <h1 className="mt-2 text-[25px] font-semibold tracking-tight text-foreground">
+          <h1 className="text-xl font-semibold tracking-tight text-foreground">
             Accounts Executive Dashboard
           </h1>
-          <p className="mt-0.2 text-[16px] text-muted-foreground">
+          <p className="mt-0.5 text-sm text-muted-foreground">
             Configure module incentives, track SA/BSA payouts, export approved sheets, and settle UTRs
           </p>
         </div>
@@ -235,8 +237,8 @@ export default function AeDashboardPage() {
         {/* Top Hero Metrics — matching HomePage gradient + stat cards */}
         <section className="space-y-4">
           <div>
-            <h2 className="text-2xl font-semibold text-foreground">Incentive Pool Overview</h2>
-            <p className="text-lg text-muted-foreground">
+            <h2 className="text-base font-semibold text-foreground">Incentive Pool Overview</h2>
+            <p className="text-sm text-muted-foreground">
               Live totals across all modules for qualified SA &amp; BSA leads
             </p>
           </div>
@@ -287,8 +289,8 @@ export default function AeDashboardPage() {
         <section className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h2 className="text-2xl font-semibold text-foreground">Payout Pipeline by Status</h2>
-              <p className="text-lg text-muted-foreground">
+              <h2 className="text-base font-semibold text-foreground">Payout Pipeline by Status</h2>
+              <p className="text-sm text-muted-foreground">
                 Click any stage to open the filtered SA / BSA users list
               </p>
             </div>
@@ -327,7 +329,7 @@ export default function AeDashboardPage() {
                       <Icon className="size-4" />
                     </span>
                   </div>
-                  <p className="mt-3 text-xl font-bold tabular-nums text-foreground">
+                  <p className="mt-2.5 text-lg font-bold tabular-nums text-foreground">
                     {formatCurrencyINR(info.amount)}
                   </p>
                   <p className="mt-1 text-xs text-muted-foreground">

@@ -87,10 +87,10 @@ export default function AeSettlementsPage() {
     <>
       <PageHeader>
         <div>
-          <h1 className="mt-2 text-[25px] font-semibold tracking-tight text-foreground">
+          <h1 className="text-xl font-semibold tracking-tight text-foreground">
             UTR &amp; Bank Settlement
           </h1>
-          <p className="mt-0.2 text-[16px] text-muted-foreground">
+          <p className="mt-0.5 text-sm text-muted-foreground">
             Download Approved Excel sheets for external bank payout and upload returned UTR files to mark Paid
           </p>
         </div>

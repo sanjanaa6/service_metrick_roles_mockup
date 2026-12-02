@@ -91,10 +91,10 @@ export function LeadConversionStagesCard({
             { label: "Converted", val: convertedLeads, cls: "text-emerald-500" },
           ].map((s) => (
             <div key={s.label} className="text-center min-w-[80px]">
-              <p className={`text-2xl font-bold ${s.cls}`}>
+              <p className={`text-lg font-bold tabular-nums ${s.cls}`}>
                 {isPending ? "—" : s.val.toLocaleString()}
               </p>
-              <p className="text-lg text-muted-foreground">{s.label}</p>
+              <p className="text-xs text-muted-foreground">{s.label}</p>
             </div>
           ))}
         </div>

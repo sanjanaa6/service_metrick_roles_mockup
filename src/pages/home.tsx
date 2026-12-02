@@ -39,10 +39,10 @@ const HomePage = () => {
     <>
       <PageHeader>
         <div>
-          <h1 className="text-[25px] font-semibold text-foreground tracking-tight mt-2">
+          <h1 className="text-xl font-semibold text-foreground tracking-tight">
             Service Metrik Dashboard
           </h1>
-          <p className="text-[16px] text-muted-foreground mt-0.2">
+          <p className="text-sm text-muted-foreground mt-0.5">
             Monitor and manage your business metrics
           </p>
         </div>

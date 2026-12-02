@@ -27,10 +27,10 @@ export default function AePayoutsPage() {
     <>
       <PageHeader>
         <div>
-          <h1 className="mt-2 text-[25px] font-semibold tracking-tight text-foreground">
+          <h1 className="text-xl font-semibold tracking-tight text-foreground">
             SA / BSA Users List &amp; Payouts
           </h1>
-          <p className="mt-0.2 text-[16px] text-muted-foreground">
+          <p className="mt-0.5 text-sm text-muted-foreground">
             Submit requests, track SuperAdmin approval status, expand module incentives, download Excel sheets, and upload UTRs
           </p>
         </div>

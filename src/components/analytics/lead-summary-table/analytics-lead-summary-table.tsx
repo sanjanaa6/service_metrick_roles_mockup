@@ -112,10 +112,10 @@ export function AnalyticsLeadSummaryTable({
       <CardContent className="flex h-full flex-col gap-4 px-5">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-start lg:justify-between">
           <div>
-            <h3 className="text-[21px] font-bold uppercase tracking-[0.4px] text-muted-foreground">
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-foreground/90">
               Lead Summary Table
             </h3>
-            <p className="-mt-0.5 text-[17px] text-muted-foreground">
+            <p className="mt-0.5 text-xs text-muted-foreground">
               Branch-wise lead performance overview
             </p>
           </div>

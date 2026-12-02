@@ -8,10 +8,10 @@ export function AllLeadsPageHeader({ totalLeads }: AllLeadsPageHeaderProps) {
   return (
     <PageHeader>
       <div>
-        <h1 className="text-[25px] font-semibold text-foreground tracking-tight mt-2">
+        <h1 className="text-xl font-semibold text-foreground tracking-tight">
           All Leads
         </h1>
-        <p className="text-[16px] text-muted-foreground mt-0">
+        <p className="text-sm text-muted-foreground mt-0.5">
           Track and manage leads in one place
         </p>
       </div>
